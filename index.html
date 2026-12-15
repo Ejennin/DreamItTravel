@@ -148,7 +148,7 @@
         .cta-button-secondary {
             background: transparent;
             color: #d4af8f;
-            border: 3px solid #d4af8f;
+            border: 2px solid #d4af8f;
             padding: 1rem 2.5rem;
         }
 
@@ -405,6 +405,72 @@
             letter-spacing: 1px;
         }
 
+        /* THAILAND PACKAGE */
+        .package {
+            display: grid;
+            grid-template-columns: minmax(0, 5fr) minmax(0, 6fr);
+            background: #fff;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            margin-top: 3rem;
+            scroll-margin-top: 110px;
+        }
+
+        .package-flyer {
+            display: flex;
+            align-items: center;
+            background: #000;
+        }
+
+        .package-flyer img {
+            display: block;
+            width: 100%;
+            height: auto;
+        }
+
+        .package-content {
+            padding: 2.5rem;
+        }
+
+        .package-content h3 {
+            font-size: 2.2rem;
+            font-weight: normal;
+            letter-spacing: 1px;
+            line-height: 1.2;
+        }
+
+        .package-content h4 {
+            font-size: 1.1rem;
+            letter-spacing: 1px;
+            margin: 1.5rem 0 0.5rem;
+        }
+
+        .package-price {
+            font-size: 1.5rem;
+            margin-top: 0.75rem;
+        }
+
+        .package-terms,
+        .package-content li {
+            color: #555;
+        }
+
+        .package-content ul {
+            padding-left: 1.2rem;
+        }
+
+        .package-dates {
+            font-size: 1.1rem;
+        }
+
+        .package-content .cta-button {
+            margin-top: 2rem;
+        }
+
+        .package-content .cta-button:hover {
+            background: #000;
+            color: #d4af8f;
+        }
+
         /* HOW IT WORKS */
         .how-it-works {
             background: #000;
@@ -541,55 +607,6 @@
             font-size: 0.9rem;
         }
 
-        /* DESIGNER CREDIT */
-        .designer-credit {
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            gap: 1.75rem;
-            margin: 2.25rem auto 0;
-            padding-top: 2rem;
-            border-top: 1px solid #242424;
-            max-width: 760px;
-            text-align: left;
-        }
-        .designer-credit img {
-            width: 120px;
-            height: 120px;
-            border-radius: 50%;
-            object-fit: cover;
-            border: 3px solid #d4af8f;
-            flex-shrink: 0;
-        }
-        .designer-credit .credit-name {
-            color: #f5f5f5;
-            font-size: 1.5rem;
-            letter-spacing: 0.5px;
-        }
-        .designer-credit .credit-offer {
-            color: #d4af8f;
-            font-size: 1.3rem;
-            margin-top: 0.35rem;
-        }
-        .designer-credit .credit-scan {
-            color: #aaa;
-            font-size: 1rem;
-            margin-top: 0.35rem;
-        }
-        .designer-credit .credit-qr img {
-            width: 120px;
-            height: 120px;
-            border-radius: 8px;
-            border: none;
-            display: block;
-        }
-
-        @media (max-width: 600px) {
-            .designer-credit { flex-wrap: wrap; text-align: center; gap: 1rem; }
-            .designer-credit > div { flex-basis: 100%; order: -1; }
-            .designer-credit img, .designer-credit .credit-qr img { width: 100px; height: 100px; }
-        }
-
         /* RESPONSIVE */
         @media (max-width: 1024px) {
             .why-cards,
@@ -604,6 +621,10 @@
             }
 
             .difference-content {
+                grid-template-columns: 1fr;
+            }
+
+            .package {
                 grid-template-columns: 1fr;
             }
         }
@@ -641,6 +662,10 @@
 
             .contact-phone {
                 font-size: 1.8rem;
+            }
+
+            .package-content {
+                padding: 1.75rem 1.5rem;
             }
         }
     </style>
@@ -702,24 +727,24 @@
 <section class="destinations" id="destinations">
     <h2 class="section-title">🗺️ WHERE WILL YOU DREAM NEXT?</h2>
     <div class="destinations-grid">
-        <a href="#" class="destination-tile" style="background-image: url('https://images.unsplash.com/photo-1547471080-7cc2caa01a7e?auto=format&fit=crop&w=800&q=80');">
+        <a href="https://forms.gle/FPjWpzpexhdz171k9" target="_blank" rel="noopener noreferrer" class="destination-tile" style="background-image: url('https://images.unsplash.com/photo-1547471080-7cc2caa01a7e?auto=format&fit=crop&w=800&q=80');">
             <h3>🇬🇭 GHANA</h3>
             <p>Accra • Kumasi • Culture • History • Adventure</p>
         </a>
-        <a href="#" class="destination-tile" style="background-image: url('https://images.unsplash.com/photo-1570077188670-e3a8d69ac5ff?auto=format&fit=crop&w=800&q=80');">
+        <a href="https://forms.gle/FPjWpzpexhdz171k9" target="_blank" rel="noopener noreferrer" class="destination-tile" style="background-image: url('https://images.unsplash.com/photo-1570077188670-e3a8d69ac5ff?auto=format&fit=crop&w=800&q=80');">
             <h3>🇬🇷 GREECE</h3>
             <p>Athens • Santorini • Mykonos • Paradise</p>
         </a>
-        <a href="#" class="destination-tile" style="background-image: url('https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=800&q=80');">
+        <a href="https://forms.gle/FPjWpzpexhdz171k9" target="_blank" rel="noopener noreferrer" class="destination-tile" style="background-image: url('https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=800&q=80');">
             <h3>🇦🇪 DUBAI</h3>
             <p>Luxury • Shopping • Desert Adventures</p>
         </a>
-        <a href="#" class="destination-tile" style="background-image: url('https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=800&q=80');">
+        <a href="https://forms.gle/FPjWpzpexhdz171k9" target="_blank" rel="noopener noreferrer" class="destination-tile" style="background-image: url('https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=800&q=80');">
             <h3>🌴 CARIBBEAN</h3>
             <p>Jamaica • Barbados • St. Maarten • Turks & Caicos</p>
         </a>
         <!-- Using carnival.jpg here to capture vibrant Caribbean/Group festival vibes -->
-        <a href="#" class="destination-tile" style="background-image: url('images/carnival.jpg');">
+        <a href="https://forms.gle/FPjWpzpexhdz171k9" target="_blank" rel="noopener noreferrer" class="destination-tile" style="background-image: url('images/carnival.jpg');">
             <h3>🎉 CARNIVAL & FESTIVALS</h3>
             <p>Immersive Cultural Celebrations & Group Trips</p>
         </a>
@@ -782,6 +807,38 @@
 <!-- FEATURED TRIPS -->
 <section class="featured" id="trips">
     <h2 class="section-title">⭐ FEATURED TRIPS</h2>
+    <div class="package" id="thailand">
+        <a href="images/thailand-2027.jpg" class="package-flyer" target="_blank" rel="noopener noreferrer">
+            <img src="images/thailand-2027.jpg" width="1199" height="1312" alt="Dream It Travel Thailand 2027 flyer (opens full size)">
+        </a>
+        <div class="package-content">
+            <h3>Thailand 2027</h3>
+            <p class="package-terms">Culture • Adventure • Wildlife • Islands • Cuisine</p>
+            <p class="package-price"><strong>From $1,898</strong> per person</p>
+            <p class="package-terms">Double occupancy. $200 deposit per person. Flights not included.</p>
+            <h4>Travel Dates</h4>
+            <ul class="package-dates">
+                <li>March 9 – 16, 2027</li>
+                <li>May 11 – 16, 2027</li>
+                <li>June 8 – 13, 2027</li>
+            </ul>
+            <h4>Package Includes</h4>
+            <ul>
+                <li>2 nights' accommodation in Pattaya</li>
+                <li>3 nights' accommodation in Bangkok</li>
+                <li>Daily breakfast (from Day 2 onwards)</li>
+                <li>Visit to Tiger Topia Sriracha Tiger Zoo</li>
+                <li>Half-day Coral Island tour with lunch</li>
+                <li>Half-day city tour in Bangkok</li>
+                <li>Chao Phraya Princess dinner cruise</li>
+                <li>Transfer: Bangkok airport to Pattaya hotel</li>
+                <li>Transfer: Pattaya hotel to Bangkok hotel (via Sriracha Zoo)</li>
+                <li>Transfer: Bangkok hotel to Bangkok airport</li>
+                <li>All tours and transfers on a sharing basis</li>
+            </ul>
+            <a href="mailto:dreamittravel0@gmail.com?subject=Thailand%202027%20Package" class="cta-button">ASK ABOUT THAILAND</a>
+        </div>
+    </div>
     <div class="trips-grid">
         <div class="trip-card">
             <!-- Using resort-pool.jpg for upscale resort group packages -->
@@ -850,7 +907,7 @@
     <h3 class="section-subtitle">Your Dream Vacation Starts Here</h3>
     <p>Don't spend hours searching hundreds of websites.</p>
     <p>Let a travel professional do the research and help you create a trip worth remembering.</p>
-    <a href="#contact" class="cta-button" style="background: #000; color: #d4af8f; border: 3px solid #d4af8f; margin-top: 1.5rem;">START MY TRAVEL REQUEST</a>
+    <a href="#contact" class="cta-button" style="background: #000; color: #d4af8f; border: 2px solid #d4af8f; margin-top: 1.5rem;">START MY TRAVEL REQUEST</a>
     <p style="margin-top: 2rem; font-size: 0.9rem;">Research fees may apply. Travel protection is highly recommended.</p>
 </section>
 
@@ -880,17 +937,7 @@
 <footer>
     <p>&copy; 2026 Dream It Travel. All rights reserved. | Luxury Travel Planning & Experiences</p>
     <p style="margin-top: 0.5rem;">Travel Beyond the Ordinary.</p>
-    <div class="designer-credit">
-        <img src="images/eric-jennings.jpg" alt="Eric Jennings, Jennings Tech LLC">
-        <div>
-            <div class="credit-name">Website by Jennings Tech LLC</div>
-            <div class="credit-offer">Landing pages starting at $300</div>
-            <div class="credit-scan">Scan to get a quote</div>
-        </div>
-        <a href="mailto:ericjennings@jenningstechllc.com?subject=Landing%20Page%20Inquiry" class="credit-qr" aria-label="Email Jennings Tech LLC">
-            <img src="images/jennings-tech-qr.png" alt="QR code to email Jennings Tech LLC">
-        </a>
-    </div>
+    <p style="margin-top: 0.5rem; font-size: 0.8rem;">Site by Jennings Tech</p>
 </footer>
 
 </body>
